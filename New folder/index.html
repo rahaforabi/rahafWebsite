@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Flow Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="logoo.png" alt="logo" class="logo">
+      <h1 id="page-title"></h1>
+    </div>
+
+    <form id="paymentForm">
+      <!-- Step 1: Personal Info -->
+      <section class="form-step active" id="step1">
+        <label>Full Name
+          <input type="text" id="name" required />
+        </label>
+        <label>Email
+          <input type="email" id="email" required />
+        </label>
+        <button type="button" class="next-btn">Next</button>
+      </section>
+
+      <!-- Step 2: Address -->
+      <section class="form-step" id="step2">
+        <h1 id="page-title"></h1>
+        <label>Address
+          <input type="text" id="address" required />
+        </label>
+        <label>City
+          <input type="text" id="city" required />
+        </label>
+        <label>Postal Code
+          <input type="text" id="postal" required />
+        </label>
+        <div class="buttons">
+          <button type="button" class="back-btn">Back</button>
+          <button type="button" class="next-btn">Next</button>
+        </div>
+      </section>
+
+      <!-- Step 3: Payment Details -->
+      <section class="form-step" id="step3">
+        <h1 id="page-title"></h1>
+        <label>Card Number
+          <input type="text" id="cardNumber" maxlength="19" required />
+        </label>
+        <label>Expiry (MM/YY)
+          <input type="text" id="expiry" placeholder="MM/YY" required />
+        </label>
+        <label>CVC
+          <input type="text" id="cvc" maxlength="4" required />
+        </label>
+        <div class="buttons">
+          <button type="button" class="back-btn">Back</button>
+          <button type="button" class="next-btn">Next</button>
+        </div>
+      </section>
+
+      <!-- Step 4: Review -->
+      <section class="form-step" id="step4">
+        <h1 id="page-title"></h1>
+        <div id="review"></div>
+        <div class="buttons">
+          <button type="button" class="back-btn">Back</button>
+          <button type="submit">Submit Payment</button>
+        </div>
+      </section>
+
+      <!-- Step 5: Result -->
+      <section class="form-step" id="step5">
+        <h2 id="result-title"></h2>
+        <p id="result-message"></p>
+        <button type="button" onclick="location.reload()">Start Over</button>
+      </section>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
